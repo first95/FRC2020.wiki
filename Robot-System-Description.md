@@ -22,7 +22,7 @@
   * Actuators: 2 Talon SRX/SIMs (working together for sufficient power, not operating independently)
   * Sensors: none
 * Vision -- provide automated detection of info and possibly improve driver view
-  * Actuators: something to turn lights off/on (1-2? motors?)
+  * Actuators: Talon SRX hooked up to two light sources (one green, one white) such that "forward" illuminates one and "reverse" illuminates the other
   * Sensors: camera for vision target detection for outer port; camera for control panel; maybe camera for driver vision
 * Spinner -- move control panel (lower priority, may not be implemented for first event)
   * Actuators: Talon SRX/SIM

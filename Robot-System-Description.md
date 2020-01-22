@@ -24,6 +24,6 @@
 * Vision -- provide automated detection of info and possibly improve driver view
   * Actuators: something to turn lights off/on (1-2? motors?)
   * Sensors: camera for vision target detection for outer port; camera for control panel; maybe camera for driver vision
-* Spinner -- move control panel
+* Spinner -- move control panel (lower priority, may not be implemented for first event)
   * Actuators: Talon SRX/SIM
   * Sensors: encoder

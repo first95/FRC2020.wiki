@@ -7,11 +7,11 @@
     * Sensors: none (no closed-loop control needed, so no encoders even)
   * Singulator -- help line up power cells to prepare them for shooter (indexer part)
     * Actuators: 2 Talon SRX/SIM (to spin, working together for additional power)
-    * Sensors: none (no closed-loop control needed, so no encoders even)
+    * Sensors: likely none (no closed-loop control needed, so no encoders even); possibly a bunch of banner sensors if we find that it's not sufficient to do power cell counting just in the indexer
 * Shooter -- shoot power cells
   * Indexer -- feed power cells one-by-one from collector 
-    * Actuators: 1 Talon SRX/SIM (to spin); 1 pneumatic (to deploy and retract)
-    * Sensors: none (no closed-loop control needed, so no encoders even)
+    * Actuators: 1 Spark Max/Neo
+    * Sensors: built-in encoder or possibly mag encoder instead; 1-2 banner sensors to track number of power cells in robot
   * Shooter -- shoot power cells from indexer out of robot
     * Actuators: 1-2 Spark Max/Neos (to spin, working together for additional power)
     * Sensors: built-in encoder to do closed-loop speed control (probably only one for "lead" and if second, have follow)

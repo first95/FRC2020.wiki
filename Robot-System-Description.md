@@ -9,13 +9,17 @@
     * Commands: manual control for each component (Talon and pneumatic) (pneumatic will be deploy and retract where button press changes state and doesn't need to be held; for motor, likely press and hold to turn on and let go to turn off)
   * Singulator -- store collected power cells and send them to the shooter one at a time (indexer part)
     * Actuators: 2 Talon SRX/SIM (to spin, working together for additional power)
-    * Sensors: likely none (no closed-loop control needed, so no encoders even); possibly a bunch of banner sensors if we find that it's not sufficient to do power cell counting just in the indexer
-    * Commands: manual control
+    * Sensors: One optical sensor indicating the presence of one or more balls
+    * Commands: manual control at first for debugging, followed by fully automatic control based on sensors in singulator an indexer
 * Shooter -- shoot power cells
   * Indexer -- feed power cells one-by-one from collector 
     * Actuators: 1 Spark Max/Neo
-    * Sensors: built-in encoder or possibly mag encoder instead; 1-2 banner sensors to track number of power cells in robot
-    * Commands: manual control from driver perspective but likely closed-loop speed control under the hood
+    * Sensors: 
+      * built-in encoder or possibly mag encoder instead
+      * 1 optical sensor at the entrance from the singulator, indicating that activating the indexer will draw a ball into the indexer
+      * 1 optical sensor a few inches in from the entrance from the singular, indicating that a ball has been successfully pulled in from the singulator
+      * 1 optical sensor at the entrance to the shooter, indicating that activating the indexer will push it into the shooter
+    * Commands: manual control from driver perspective but likely closed-loop speed control under the hood.  Ideally this would be fully automated.
   * Shooter -- shoot power cells from indexer out of robot
     * Actuators: 1-2 Spark Max/Neos (to spin, working together for additional power)
     * Sensors: built-in encoder to do closed-loop speed control (probably only one for "lead" and if second, have follow)
